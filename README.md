@@ -1,16 +1,27 @@
-## Hi there 👋
+# Greetings, I'm Lagos512 🧪
 
-<!--
-**Lagos512/Lagos512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · Diving into TypeScript
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Interested in debugging and testing
+- 🌱 Learning French and Romanian
+- 📍 Based in Prague
+
+### Tech I use
+
+- `Rust & WebAssembly`
+- `Julia`
+- `Dart`
+- `C++`
+- `C++ & Python`
+- `Zig`
+- `Bash`
+
+### These days
+
+- 🔨 Building a game prototype
+- 📚 Learning SQL and OCaml
+- 🧪 Exploring APIs
+
+_Thanks for reading — feel free to look around._
